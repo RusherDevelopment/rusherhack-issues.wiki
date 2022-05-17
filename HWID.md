@@ -4,7 +4,7 @@ Like most paid clients, Rusherhack uses a HWID system to verify that users are r
 
 ## How to reset your HWID
 
-Just DM John on Discord and ask for a HWID reset.
+In the Rusher discord, ping a support member in the #support-and-hwid channel.
 
 ## How to authorize a second computer/HWID
 
