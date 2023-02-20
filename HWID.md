@@ -8,6 +8,8 @@ In the Rusher discord, ping a support member in the #support-and-hwid channel.
 
 ## How to authorize a second computer/HWID
 
+**THIS IS ONLY FOR WHITELISTING A SECOND COMPUTER**
+
 1. Start recording your screen on your second PC
    - [How to record your Windows PC screen using Xbox Game Bar](https://www.theverge.com/2020/4/21/21222533/record-screen-pc-windows-laptop-xbox-game-bar-how-to)
    - [Open Broadcaster Software](https://obsproject.com/) (OBS)
